@@ -1,0 +1,66 @@
+{
+  "taller": {
+    "nombre": "Taller Ejemplo",
+    "whatsapp": "5491100000000",
+    "telefono": "11 0000-0000",
+    "email": "",
+    "instagram": "",
+    "direccion": "Calle Ejemplo 1234, Tu ciudad",
+    "mapa": "",
+    "horarios": [
+      { "dias": "Lunes a viernes", "horas": "8:00 a 18:00" },
+      { "dias": "Sábados", "horas": "8:30 a 13:00" },
+      { "dias": "Domingos y feriados", "horas": "Cerrado" }
+    ]
+  },
+
+  "mensajes": {
+    "consulta": "Hola, me comunico desde la página web para hacer una consulta.",
+    "turno": "Hola, me comunico desde la página web porque quiero solicitar un turno.",
+    "turnoServicio": "Hola, me comunico desde la página web porque quiero solicitar un turno para {servicio}."
+  },
+
+  "avisos": {
+    "galeria": "Ilustraciones y videos provisorios, hasta cargar el material del taller.",
+    "testimonios": "Testimonios de muestra, hasta cargar opiniones reales."
+  },
+
+  "servicios": {
+    "mecanica-general": {
+      "nombreEnMensaje": "mecánica general",
+      "imagen": "assets/img/servicio-mecanica.svg",
+      "alt": "Ilustración de un pistón con su biela"
+    },
+    "aceite-filtros": {
+      "nombreEnMensaje": "cambio de aceite y filtros",
+      "imagen": "assets/img/servicio-aceite.svg",
+      "alt": "Ilustración de un filtro de aceite"
+    },
+    "diagnostico": {
+      "nombreEnMensaje": "diagnóstico computarizado",
+      "imagen": "assets/img/servicio-diagnostico.svg",
+      "alt": "Ilustración de un conector de diagnóstico OBD"
+    }
+  },
+
+  "galeria": [
+    { "imagen": "assets/img/foto-elevador.svg", "titulo": "Auto en el elevador", "alt": "Ilustración de un auto sobre un elevador de dos columnas" },
+    { "imagen": "assets/img/foto-frenos.svg", "titulo": "Discos y pinzas de freno", "alt": "Ilustración de un disco de freno con pinza amarilla" },
+    { "imagen": "assets/img/foto-herramientas.svg", "titulo": "Herramientas", "alt": "Ilustración de seis llaves combinadas de distinto tamaño" },
+    { "imagen": "assets/img/foto-tablero.svg", "titulo": "Control de tablero", "alt": "Ilustración de un cuentarrevoluciones" },
+    { "imagen": "assets/img/foto-cubierta.svg", "titulo": "Ruedas y tren delantero", "alt": "Ilustración de una rueda con llanta de aleación" },
+    { "imagen": "assets/img/foto-aceite.svg", "titulo": "Cambio de aceite", "alt": "Ilustración de un bidón cargando aceite en un embudo" }
+  ],
+
+  "videos": [
+    { "titulo": "Revisión de frenos", "url": "assets/video/frenos.mp4", "poster": "assets/img/poster-frenos.svg", "alt": "Disco de freno girando", "formato": "vertical" },
+    { "titulo": "Cambio de aceite", "url": "assets/video/aceite.mp4", "poster": "assets/img/poster-aceite.svg", "alt": "Aceite cayendo en un embudo", "formato": "vertical" },
+    { "titulo": "Lectura de motor", "url": "assets/video/diagnostico.mp4", "poster": "assets/img/poster-diagnostico.svg", "alt": "Aguja de cuentarrevoluciones subiendo", "formato": "vertical" }
+  ],
+
+  "testimonios": [
+    { "nombre": "Nombre del cliente", "trabajo": "Auto mediano, mecánica general", "calificacion": 5, "texto": "Acá va la opinión de un cliente sobre el arreglo: qué problema tenía el auto y cómo quedó." },
+    { "nombre": "Nombre de la clienta", "trabajo": "Auto chico, cambio de aceite y filtros", "calificacion": 5, "texto": "Acá va una opinión sobre el service: cuánto tardó, cómo la atendieron y si volvería." },
+    { "nombre": "Nombre del cliente", "trabajo": "Camioneta, diagnóstico computarizado", "calificacion": 4, "texto": "Acá va una opinión sobre el diagnóstico: qué testigo se prendió y qué encontraron en el taller." }
+  ]
+}
